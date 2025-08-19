@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# This script generates README.md just like the Makefile would
+
+echo "# Guessing Game Project" > README.md
+echo "" >> README.md
+echo "## Date and Time" >> README.md
+date >> README.md
+echo "" >> README.md
+echo "## Number of Lines in guessinggame.sh" >> README.md
+wc -l < guessinggame.sh >> README.md
